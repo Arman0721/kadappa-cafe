@@ -3,13 +3,72 @@ import HTMLFlipBook from 'react-pageflip';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, ChevronLeft, ChevronRight } from 'lucide-react'; // Import arrows
 
+const MENU_PAGES = [
+  { title: 'BURGERS', items: [
+    ['Classic Veg Crunch Burger', 79], ['Double Cheese Overload Burger', 129],
+    ['Peri-Peri Paneer Burger', 149], ['Aloo Tikki Burger', 59],
+    ['Masala Paneer Burger', 119], ['Cheese Corn Burger', 99],
+  ]},
+  { title: 'PIZZAS', items: [
+    ['Classic Cheese Margherita', 149], ['Onion Capsicum Pizza', 179],
+    ['Corn Cheese Pizza', 199], ['Vibhav Farm Fresh Pizza', 219],
+    ['Smoky Tandoori Paneer Pizza', 249], ['Paneer Makhani Pizza', 259],
+  ]},
+  { title: 'PASTA & CHOWMEIN', items: [
+    ['Masala Pasta', 139], ['Red Sauce Arrabbiata Pasta', 149],
+    ['Creamy White Sauce Alfredo Pasta', 159], ['Signature Pink Sauce Penne', 169],
+    ['Veg Hakka Chowmein', 99], ['Schezwan Chowmein', 129], ['Paneer Chowmein', 149],
+  ]},
+  { title: 'MOMOS, WRAPS & SANDWICHES', items: [
+    ['Classic Steamed Veg Momos (8 pcs)', 89], ['Crunchy Kurkure Veg Momos (8 pcs)', 119],
+    ['Fried Veg Momos (8 pcs)', 109], ['Crispy Herb Veg Wrap', 109],
+    ['Chipotle Paneer Tortilla Wrap', 149], ['Mumbai Veg Cheese Grill', 99],
+    ['Paneer Tikka Club Sandwich', 139],
+  ]},
+  { title: 'INDIAN FAST FOOD', items: [
+    ['Pav Bhaji', 129], ['Chole Bhature', 119], ['Masala Maggi', 79],
+    ['Veg Fried Rice', 119], ['Paneer Fried Rice', 149],
+    ['Classic Golden French Fries', 79], ['Peri-Peri Cheese Loaded Fries', 129],
+  ]},
+  { title: 'MOJITOS, COFFEE & COMBOS', items: [
+    ['Classic Virgin Mint Mojito', 89], ['Electric Blue Lagoon Mojito', 99],
+    ['ZORKO Signature Cold Coffee', 109], ['Belgian Choco Hazelnut Frappe', 139],
+    ["Food Lover's Burger Value Combo", 189], ['Vibhav Nagar Squad Feast Combo', 399],
+  ]},
+];
+
 const Page = React.forwardRef((props, ref) => {
   return (
     <div className="page" ref={ref} style={{backgroundColor: 'var(--color-charred-clove)', overflow: 'hidden', boxShadow: 'inset 0 0 30px rgba(0,0,0,0.5)'}}>
-      {props.image ? (
-        <img src={props.image} alt={`Menu Page`} style={{width: '100%', height: '100%', objectFit: 'contain'}} />
+      {props.cover ? (
+        <div style={{width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '18px', padding: '36px', textAlign: 'center'}}>
+          <img src="/zorko-logo.webp" alt="ZORKO" style={{width: '72%', maxWidth: '260px', background: '#fff', borderRadius: '18px', padding: '14px'}} />
+          <div style={{fontFamily: "var(--font-salmond)", fontSize: '42px', color: '#FFF', letterSpacing: '0.08em'}}>MENU</div>
+          <div style={{color: 'var(--color-tiger-gold)', letterSpacing: '0.25em', fontSize: '12px', fontWeight: '700'}}>BRAND OF FOOD LOVERS</div>
+          <div style={{color: '#A0B3A6', fontSize: '13px'}}>100% Pure Veg • Firozabad</div>
+        </div>
+      ) : props.data ? (
+        <div style={{width: '100%', height: '100%', padding: '38px 34px', display: 'flex', flexDirection: 'column'}}>
+          <div style={{fontFamily: "var(--font-salmond)", fontSize: '27px', color: 'var(--color-tiger-gold)', letterSpacing: '0.06em', marginBottom: '6px'}}>{props.data.title}</div>
+          <div style={{width: '54px', height: '3px', backgroundColor: 'var(--color-tiger-gold)', marginBottom: '24px'}}></div>
+          <div style={{display: 'flex', flexDirection: 'column', gap: '17px'}}>
+            {props.data.items.map(([name, price]) => (
+              <div key={name} style={{display: 'flex', alignItems: 'baseline', gap: '10px'}}>
+                <span style={{color: '#FFF', fontSize: '15px', fontWeight: '600'}}>{name}</span>
+                <span style={{flex: 1, borderBottom: '1px dotted rgba(255,193,7,0.45)'}}></span>
+                <span style={{color: 'var(--color-tiger-gold)', fontSize: '16px', fontWeight: '800'}}>₹{price}</span>
+              </div>
+            ))}
+          </div>
+          <div style={{marginTop: 'auto', color: '#A0B3A6', fontSize: '12px', letterSpacing: '0.15em'}}>ZORKO • BRAND OF FOOD LOVERS</div>
+        </div>
       ) : (
-        <div style={{width: '100%', height: '100%', backgroundColor: 'var(--color-charred-clove)'}}></div>
+        <div style={{width: '100%', height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '14px', padding: '36px', textAlign: 'center'}}>
+          <img src="/zorko-logo.webp" alt="ZORKO" style={{width: '60%', maxWidth: '220px', background: '#fff', borderRadius: '18px', padding: '12px'}} />
+          <div style={{color: '#FFF', fontSize: '15px', lineHeight: '1.7'}}>Shivhare Fitness Building, Jalesar Road,<br/>Vibhav Nagar, Firozabad</div>
+          <div style={{color: 'var(--color-tiger-gold)', fontWeight: '800'}}>+91 8077093159</div>
+          <div style={{color: '#A0B3A6', fontSize: '13px'}}>Open Daily 10 AM – 10 PM • @zorko_firozabad</div>
+        </div>
       )}
     </div>
   );
@@ -163,7 +222,7 @@ const Menu = () => {
 
             {/* Next Page Arrow */}
             <AnimatePresence>
-              {isOpen && currentPage < 4 && (
+              {isOpen && currentPage < 7 && (
                 <motion.button
                   initial={{ opacity: 0, x: -10 }}
                   animate={{ opacity: 1, x: 0 }}
@@ -240,12 +299,9 @@ const Menu = () => {
               className="menu-flipbook"
               onFlip={handlePageChange}
             >
-              <Page image="/Menu/1.png" />
-              <Page image="/Menu/2.png" />
-              <Page image="/Menu/3.png" />
-              <Page image="/Menu/4.png" />
-              <Page image="/Menu/5.png" />
-              <Page image="" />
+              <Page cover />
+              {MENU_PAGES.map((data) => <Page key={data.title} data={data} />)}
+              <Page />
             </HTMLFlipBook>
           </motion.div>
           
@@ -271,25 +327,25 @@ const Menu = () => {
                 </h2>
                 
                 <p style={{ color: '#A0B3A6', fontFamily: "system-ui, sans-serif", fontSize: '15px', lineHeight: '1.6', marginBottom: '30px' }}>
-                  Turn the pages to explore our handcrafted dishes. From crispy burgers to rich, aromatic cold coffee—every recipe is made fresh at ZORKO Firozabad.
+                  Turn the pages to explore our Indian fast food menu — burgers, multiple pizzas, pasta, chowmein, momos and more, made fresh at ZORKO Firozabad.
                 </p>
                 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
                   <div>
-                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Signature Dosas</div>
-                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Crisp, golden perfection served with homemade chutneys.</div>
+                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Signature Burgers</div>
+                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Crisp, cheesy perfection starting at just ₹59.</div>
                   </div>
                   <div>
-                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Traditional Thalis</div>
-                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>A grand feast featuring 12 authentic, freshly prepared items.</div>
+                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Multiple Pizzas</div>
+                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Margherita to Paneer Makhani, six cheesy varieties.</div>
                   </div>
                   <div>
-                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Fluffy Idlis</div>
-                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Melt-in-your-mouth steamed classics, served piping hot.</div>
+                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Pasta & Chowmein</div>
+                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Creamy pasta and wok-tossed chowmein, served piping hot.</div>
                   </div>
                   <div>
-                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Filter Coffee</div>
-                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Strong, aromatic coffee to awaken your senses.</div>
+                    <div style={{ color: 'var(--color-tiger-gold)', fontFamily: "'Playfair Display', serif", fontSize: '22px', fontWeight: '600', marginBottom: '6px' }}>Cold Coffee & Mojitos</div>
+                    <div style={{ color: '#A0B3A6', fontSize: '13px', lineHeight: '1.5' }}>Signature cold coffee and refreshing mojitos.</div>
                   </div>
                 </div>
               </motion.div>
