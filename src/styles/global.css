@@ -354,3 +354,19 @@ body{background:#0d0b09}
   .ember-thumbs img{width:118px;height:70px}
 }
 @media (prefers-reduced-motion:reduce){.ember-flames span,.ember-steam span,.ember-chevron{animation:none}}
+
+/* ===== EMBER theme on all pages ===== */
+body{background:#0d0b09!important;color:#f3ede2}
+.watermark-bg{display:none!important}
+.poster-section{background:radial-gradient(ellipse 90% 60% at 50% 20%,#2a1c11,#0d0b09 75%)!important;padding-top:170px!important}
+.text-display{color:#f7f1e5!important;font-family:'Playfair Display',serif!important}
+.text-eyebrow{color:#ffb400!important}
+section{background-color:transparent}
+main>section,main>div{padding-top:0}
+input,select,textarea{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.25)!important;color:#f3ede2!important;border-radius:9px!important}
+input::placeholder,textarea::placeholder{color:rgba(243,237,226,.5)!important}
+.btn-primary{background:#f3ede2!important;color:#171208!important;border:none!important;border-radius:9px!important;font-weight:700!important}
+.btn-primary:hover{background:#ffb400!important}
+footer{background:#0a0806!important;color:#f3ede2!important;border-top:1px solid rgba(255,180,0,.25)}
+footer a{color:rgba(243,237,226,.8)!important}
+footer a:hover{color:#ffb400!important}

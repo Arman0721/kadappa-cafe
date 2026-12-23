@@ -20,6 +20,16 @@ const DISHES = [
     price: 119, image: '/zorko-momos.webp',
   },
   {
+    id: 'pasta', category: 'PASTA', name: 'The Pink Sauce Pasta',
+    desc: 'Signature pink sauce. Penne pasta. Italian herbs.',
+    price: 169, image: '/zorko-feast.webp',
+  },
+  {
+    id: 'chowmein', category: 'CHOWMEIN', name: 'The Schezwan Chowmein',
+    desc: 'Wok-tossed noodles. Schezwan spice. Crunchy veggies.',
+    price: 129, image: '/zorko-momos.webp',
+  },
+  {
     id: 'coffee', category: 'COLD COFFEE', name: 'The Signature Coffee',
     desc: 'Slow-brewed coffee. Creamy blend. Chocolate finish.',
     price: 109, image: '/zorko-drinks.webp',

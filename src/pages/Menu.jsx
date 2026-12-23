@@ -12,7 +12,7 @@ const MENU_PAGES = [
   { title: 'PIZZAS', items: [
     ['Classic Cheese Margherita', 149], ['Onion Capsicum Pizza', 179],
     ['Corn Cheese Pizza', 199], ['Vibhav Farm Fresh Pizza', 219],
-    ['Smoky Tandoori Paneer Pizza', 249], ['Paneer Makhani Pizza', 259],
+    ['Smoky Tandoori Paneer Pizza', 249], ['Paneer Makhani Pizza', 259], ['Cheese Garlic Bread', 129], ['Veg Supreme Pizza', 279],
   ]},
   { title: 'PASTA & CHOWMEIN', items: [
     ['Masala Pasta', 139], ['Red Sauce Arrabbiata Pasta', 149],
@@ -28,12 +28,12 @@ const MENU_PAGES = [
   { title: 'INDIAN FAST FOOD', items: [
     ['Pav Bhaji', 129], ['Chole Bhature', 119], ['Masala Maggi', 79],
     ['Veg Fried Rice', 119], ['Paneer Fried Rice', 149],
-    ['Classic Golden French Fries', 79], ['Peri-Peri Cheese Loaded Fries', 129],
+    ['Classic Golden French Fries', 79], ['Peri-Peri Cheese Loaded Fries', 129], ['Veg Spring Rolls (6 pcs)', 109], ['Veg Manchurian', 149], ['Chilli Paneer Dry', 179],
   ]},
   { title: 'MOJITOS, COFFEE & COMBOS', items: [
     ['Classic Virgin Mint Mojito', 89], ['Electric Blue Lagoon Mojito', 99],
     ['ZORKO Signature Cold Coffee', 109], ['Belgian Choco Hazelnut Frappe', 139],
-    ["Food Lover's Burger Value Combo", 189], ['Vibhav Nagar Squad Feast Combo', 399],
+    ["Food Lover's Burger Value Combo", 189], ['Vibhav Nagar Squad Feast Combo', 399], ['KitKat Shake', 149], ['Choco Brownie with Ice Cream', 129],
   ]},
 ];
 
