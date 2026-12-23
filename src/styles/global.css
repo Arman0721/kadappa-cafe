@@ -582,3 +582,12 @@ html{scroll-behavior:smooth}
   .stage-flames span,.stage-steam span,.ember-chevron{animation:none!important}
   .stage-flames{opacity:1!important;transition:none}
 }
+
+/* Cinematic polish */
+.ember-outline-btn{color:#f3ede2!important;background:rgba(255,255,255,.04)}
+.pizza-stack{width:min(470px,46vw);margin-left:max(-235px,-23vw);bottom:16%}
+.skillet{width:min(500px,48vw);margin-left:max(-250px,-24vw)}
+.stage-flames{z-index:1}
+.food-stage .burger-stack,.food-stage .pizza-stack,.food-stage .skillet{z-index:2;position:absolute}
+.lettuce{background:radial-gradient(ellipse 70px 30px at 14% 62%,#7ed957 96%,transparent),radial-gradient(ellipse 86px 34px at 38% 46%,#5cb83e 96%,transparent),radial-gradient(ellipse 80px 32px at 62% 62%,#7ed957 96%,transparent),radial-gradient(ellipse 84px 34px at 86% 46%,#4da633 96%,transparent)}
+@media (max-width:900px){.pizza-stack{width:76vw;margin-left:-38vw}.skillet{width:78vw;margin-left:-39vw}}
