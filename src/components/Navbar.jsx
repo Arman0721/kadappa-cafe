@@ -1,20 +1,36 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, NavLink } from 'react-router-dom';
+import { ShoppingBag } from 'lucide-react';
 
 const Navbar = () => {
   return (
-    <nav className="navbar">
-      <div className="nav-brand">
-        <img src="/zorko-logo.webp" alt="ZORKO" style={{height: '52px', width: 'auto', background: '#fff', borderRadius: '12px', padding: '5px 10px'}} />
+    <header className="ember-nav">
+      <div className="ember-nav-row">
+        <Link to="/" className="ember-brand">
+          <img src="/zorko-logo.webp" alt="ZORKO" />
+          <span>ZORKO</span>
+        </Link>
+        <nav className="ember-nav-links">
+          <NavLink to="/menu">MENU</NavLink>
+          <NavLink to="/about">OUR KITCHEN</NavLink>
+          <NavLink to="/contact">VISIT</NavLink>
+        </nav>
+        <Link to="/book" className="ember-bag" aria-label="Book a table">
+          <ShoppingBag size={19} strokeWidth={1.6} />
+        </Link>
       </div>
-      <div className="nav-links">
-        <Link to="/" className="nav-link">HOME</Link>
-        <Link to="/about" className="nav-link">ABOUT</Link>
-        <Link to="/menu" className="nav-link">MENU</Link>
-        <Link to="/book" className="nav-link">BOOK TABLE</Link>
-        <Link to="/contact" className="nav-link">CONTACT</Link>
+      <div className="ember-subnav">
+        <Link to="/menu">BURGERS</Link>
+        <span>|</span>
+        <Link to="/menu">PIZZA</Link>
+        <span>|</span>
+        <Link to="/menu">PASTA</Link>
+        <span>|</span>
+        <Link to="/menu">CHOWMEIN</Link>
+        <span>|</span>
+        <Link to="/menu">MOMOS</Link>
       </div>
-    </nav>
+    </header>
   );
 };
 
