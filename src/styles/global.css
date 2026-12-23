@@ -411,3 +411,6 @@ footer a:hover{color:#ffb400!important}
 .ember-copy{opacity:0;translate:0 56px;transition:opacity .75s ease 1.3s,translate .75s ease 1.3s}
 .ember-screen.in-view .ember-copy,.ember-visit-screen .ember-copy{opacity:1;translate:0 0}
 .ember-plate{translate:0 0}
+.ember-flames{z-index:3;inset:auto 10% 4% 10%;height:38%}
+.ember-dish-photo{z-index:2}
+.ember-ing-chip{z-index:5}
