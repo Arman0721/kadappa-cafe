@@ -370,3 +370,12 @@ input::placeholder,textarea::placeholder{color:rgba(243,237,226,.5)!important}
 footer{background:#0a0806!important;color:#f3ede2!important;border-top:1px solid rgba(255,180,0,.25)}
 footer a{color:rgba(243,237,226,.8)!important}
 footer a:hover{color:#ffb400!important}
+
+/* EMBER polish fixes */
+.ember-stage{width:min(780px,64vw)}
+.ember-slice{width:min(640px,58vw);border-radius:26px}
+.ember-plate{width:72%;bottom:9%}
+.ember-flames{inset:auto 16% 16% 16%;height:46%;opacity:.85}
+.ember-flames span{width:11%}
+.ember-copy p{color:rgba(243,237,226,.88);font-size:16px}
+@media (max-width:900px){.ember-slice{width:86vw}.ember-stage{width:112vw}}

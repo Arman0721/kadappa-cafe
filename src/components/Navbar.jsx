@@ -7,7 +7,6 @@ const Navbar = () => {
     <header className="ember-nav">
       <div className="ember-nav-row">
         <Link to="/" className="ember-brand">
-          <img src="/zorko-logo.webp" alt="ZORKO" />
           <span>ZORKO</span>
         </Link>
         <nav className="ember-nav-links">
