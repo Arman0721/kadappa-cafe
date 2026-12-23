@@ -385,3 +385,13 @@ footer a:hover{color:#ffb400!important}
 .ember-home-v2{scroll-snap-type:y proximity}
 .ember-screen{scroll-snap-align:start}
 @media (max-width:900px){.ember-slice{margin-left:-43vw}}
+
+/* Reliable dish drop-in */
+.ember-stage{right:3vw;width:min(720px,60vw)}
+.ember-dish-photo{position:absolute;left:50%;top:4%;width:min(620px,56vw);height:min(500px,64vh);object-fit:cover;border-radius:50%;transform:translateX(-50%);border:6px solid rgba(255,180,0,.75);box-shadow:0 50px 110px rgba(0,0,0,.8)}
+.ember-plate{width:64%;bottom:7%}
+.ember-ing-chip{position:absolute;z-index:4;background:rgba(18,12,8,.88);border:1px solid rgba(255,180,0,.6);color:#ffe2ae;padding:9px 16px;border-radius:999px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 14px 34px rgba(0,0,0,.55)}
+.ember-ing-chip.chip-0{top:10%;left:0}
+.ember-ing-chip.chip-1{top:44%;right:-2%}
+.ember-ing-chip.chip-2{bottom:16%;left:6%}
+@media (max-width:900px){.ember-dish-photo{width:84vw;height:44vh}.ember-stage{width:110vw;right:50%}}

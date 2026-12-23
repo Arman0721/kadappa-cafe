@@ -66,11 +66,27 @@ const DishSection = ({ dish, index }) => {
           viewport={{ once: false, amount: 0.45 }}
           transition={{ duration: 0.7 }}
         />
-        <div className="ember-dish-stack" role="img" aria-label={dish.name}>
-          <motion.div className="ember-slice s3" {...slice(0.15)} style={{ backgroundImage: `url(${dish.image})` }} />
-          <motion.div className="ember-slice s2" {...slice(0.5)} style={{ backgroundImage: `url(${dish.image})` }} />
-          <motion.div className="ember-slice s1" {...slice(0.85)} style={{ backgroundImage: `url(${dish.image})` }} />
-        </div>
+        <motion.img
+          src={dish.image}
+          alt={dish.name}
+          className="ember-dish-photo"
+          initial={{ y: -460, opacity: 0, rotate: -7, scale: 0.82 }}
+          whileInView={{ y: 0, opacity: 1, rotate: 0, scale: 1 }}
+          viewport={{ once: false, amount: 0.45 }}
+          transition={{ delay: 0.25, duration: 1.05, type: 'spring', stiffness: 46, damping: 12 }}
+        />
+        {dish.desc.split('. ').map((part, i) => (
+          <motion.span
+            key={part}
+            className={`ember-ing-chip chip-${i}`}
+            initial={{ y: -320, opacity: 0 }}
+            whileInView={{ y: 0, opacity: 1 }}
+            viewport={{ once: false, amount: 0.45 }}
+            transition={{ delay: 0.75 + i * 0.32, duration: 0.8, type: 'spring', stiffness: 60, damping: 13 }}
+          >
+            {part.replace('.', '')}
+          </motion.span>
+        ))}
         <div className="ember-steam" aria-hidden="true"><span /><span /><span /></div>
       </div>
 
