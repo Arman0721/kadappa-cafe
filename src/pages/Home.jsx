@@ -45,7 +45,7 @@ const DISHES = [
 const DishSection = ({ dish, index }) => {
   const ref = useRef(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const rotate = useTransform(scrollYProgress, [0, 0.5, 1], [-16, 0, 14]);
+  const rotate = useTransform(scrollYProgress, [0, 0.5, 1], [-30, 0, 28]);
   const scale = useTransform(scrollYProgress, [0, 0.5, 1], [0.72, 1.06, 0.86]);
   const y = useTransform(scrollYProgress, [0, 1], [90, -90]);
   const layerY = useTransform(scrollYProgress, [0, 0.5], [70, 0]);
