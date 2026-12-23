@@ -379,3 +379,9 @@ footer a:hover{color:#ffb400!important}
 .ember-flames span{width:11%}
 .ember-copy p{color:rgba(243,237,226,.88);font-size:16px}
 @media (max-width:900px){.ember-slice{width:86vw}.ember-stage{width:112vw}}
+
+/* Animation fix: slices centered without transform conflict */
+.ember-slice{left:50%;margin-left:min(-320px,-29vw);transform:none}
+.ember-home-v2{scroll-snap-type:y proximity}
+.ember-screen{scroll-snap-align:start}
+@media (max-width:900px){.ember-slice{margin-left:-43vw}}

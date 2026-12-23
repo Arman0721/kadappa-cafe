@@ -1,6 +1,6 @@
-import React, { useRef, useState } from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion, useScroll, useTransform } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ChevronDown, Minus, Plus } from 'lucide-react';
 
 const DISHES = [
@@ -37,39 +37,50 @@ const DISHES = [
 ];
 
 const DishSection = ({ dish, index }) => {
-  const ref = useRef(null);
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'center center'] });
-
-  // Layer-by-layer assembly: three slices of the dish drop in one by one
-  const slice1Y = useTransform(scrollYProgress, [0.15, 0.55], [-260, 0]);
-  const slice2Y = useTransform(scrollYProgress, [0.3, 0.7], [-320, 0]);
-  const slice3Y = useTransform(scrollYProgress, [0.45, 0.85], [-380, 0]);
-  const sliceOpacity = useTransform(scrollYProgress, [0.1, 0.4], [0, 1]);
-  const flameOpacity = useTransform(scrollYProgress, [0.7, 0.95], [0, 1]);
-  const textOpacity = useTransform(scrollYProgress, [0.55, 0.9], [0, 1]);
-  const textY = useTransform(scrollYProgress, [0.55, 0.9], [46, 0]);
-  const plateScale = useTransform(scrollYProgress, [0, 0.5], [0.8, 1]);
-
   const next = DISHES.slice(index + 1).concat(DISHES.slice(0, index)).slice(0, 3);
+  const slice = (delay) => ({
+    initial: { y: -420, opacity: 0, rotate: -4 },
+    whileInView: { y: 0, opacity: 1, rotate: 0 },
+    viewport: { once: false, amount: 0.45 },
+    transition: { delay, duration: 0.85, type: 'spring', stiffness: 55, damping: 13 },
+  });
 
   return (
-    <section ref={ref} className="ember-screen">
+    <section className="ember-screen">
       <div className="ember-stage">
-        <motion.div className="ember-flames" style={{ opacity: flameOpacity }} aria-hidden="true">
+        <motion.div
+          className="ember-flames" aria-hidden="true"
+          initial={{ opacity: 0, scale: 0.7 }}
+          whileInView={{ opacity: 1, scale: 1 }}
+          viewport={{ once: false, amount: 0.45 }}
+          transition={{ delay: 1.15, duration: 0.7 }}
+        >
           <span /><span /><span /><span /><span />
         </motion.div>
-        <motion.div className="ember-plate" style={{ scale: plateScale }} aria-hidden="true" />
+        <motion.div
+          className="ember-plate" aria-hidden="true"
+          initial={{ scale: 0.6, opacity: 0 }}
+          whileInView={{ scale: 1, opacity: 1 }}
+          viewport={{ once: false, amount: 0.45 }}
+          transition={{ duration: 0.7 }}
+        />
         <div className="ember-dish-stack" role="img" aria-label={dish.name}>
-          <motion.div className="ember-slice s1" style={{ y: slice1Y, opacity: sliceOpacity, backgroundImage: `url(${dish.image})` }} />
-          <motion.div className="ember-slice s2" style={{ y: slice2Y, opacity: sliceOpacity, backgroundImage: `url(${dish.image})` }} />
-          <motion.div className="ember-slice s3" style={{ y: slice3Y, opacity: sliceOpacity, backgroundImage: `url(${dish.image})` }} />
+          <motion.div className="ember-slice s3" {...slice(0.15)} style={{ backgroundImage: `url(${dish.image})` }} />
+          <motion.div className="ember-slice s2" {...slice(0.5)} style={{ backgroundImage: `url(${dish.image})` }} />
+          <motion.div className="ember-slice s1" {...slice(0.85)} style={{ backgroundImage: `url(${dish.image})` }} />
         </div>
         <div className="ember-steam" aria-hidden="true"><span /><span /><span /></div>
       </div>
 
-      <motion.div className="ember-copy" style={{ opacity: textOpacity, y: textY }}>
+      <motion.div
+        className="ember-copy"
+        initial={{ opacity: 0, y: 60 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: false, amount: 0.45 }}
+        transition={{ delay: 1.25, duration: 0.75 }}
+      >
         <h2>{dish.name}</h2>
         <p>{dish.desc}</p>
         <div className="ember-amount">₹{dish.price}</div>
