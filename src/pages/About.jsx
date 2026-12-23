@@ -76,7 +76,7 @@ const About = () => {
               boxShadow: '0 30px 60px rgba(0,0,0,0.5)'
             }}>
               <img 
-                src="/zorko-feast.webp" 
+                src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=800" 
                 alt="ZORKO Food" 
                 style={{ width: '100%', height: '400px', objectFit: 'cover', borderRadius: '16px' }}
               />

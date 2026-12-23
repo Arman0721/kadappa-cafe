@@ -1,35 +1,20 @@
 import React from 'react';
-import { Link, NavLink } from 'react-router-dom';
-import { ShoppingBag } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const Navbar = () => {
   return (
-    <header className="ember-nav">
-      <div className="ember-nav-row">
-        <Link to="/" className="ember-brand">
-          <span>ZORKO</span>
-        </Link>
-        <nav className="ember-nav-links">
-          <NavLink to="/menu">MENU</NavLink>
-          <NavLink to="/about">OUR KITCHEN</NavLink>
-          <NavLink to="/contact">VISIT</NavLink>
-        </nav>
-        <Link to="/book" className="ember-bag" aria-label="Book a table">
-          <ShoppingBag size={19} strokeWidth={1.6} />
-        </Link>
+    <nav className="navbar">
+      <div className="nav-brand">
+        <img src="/zorko-logo.webp" alt="ZORKO" style={{height: '130px', width: 'auto'}} />
       </div>
-      <div className="ember-subnav">
-        <Link to="/menu">BURGERS</Link>
-        <span>|</span>
-        <Link to="/menu">PIZZA</Link>
-        <span>|</span>
-        <Link to="/menu">PASTA</Link>
-        <span>|</span>
-        <Link to="/menu">CHOWMEIN</Link>
-        <span>|</span>
-        <Link to="/menu">MOMOS</Link>
+      <div className="nav-links">
+        <Link to="/" className="nav-link">HOME</Link>
+        <Link to="/about" className="nav-link">ABOUT</Link>
+        <Link to="/menu" className="nav-link">MENU</Link>
+        <Link to="/book" className="nav-link">BOOK TABLE</Link>
+        <Link to="/contact" className="nav-link">CONTACT</Link>
       </div>
-    </header>
+    </nav>
   );
 };
 
