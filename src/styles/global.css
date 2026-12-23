@@ -395,3 +395,5 @@ footer a:hover{color:#ffb400!important}
 .ember-ing-chip.chip-1{top:44%;right:-2%}
 .ember-ing-chip.chip-2{bottom:16%;left:6%}
 @media (max-width:900px){.ember-dish-photo{width:84vw;height:44vh}.ember-stage{width:110vw;right:50%}}
+.ember-dish-photo{transform:none;margin-left:max(-310px,-28vw)}
+@media (max-width:900px){.ember-dish-photo{margin-left:-42vw}}
