@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { ChevronDown, Minus, Plus } from 'lucide-react';
 
 const DISHES = [
@@ -39,64 +38,38 @@ const DISHES = [
 const DishSection = ({ dish, index }) => {
   const [qty, setQty] = useState(1);
   const [added, setAdded] = useState(false);
+  const [inView, setInView] = useState(false);
+  const ref = useRef(null);
   const next = DISHES.slice(index + 1).concat(DISHES.slice(0, index)).slice(0, 3);
-  const slice = (delay) => ({
-    initial: { y: -420, opacity: 0, rotate: -4 },
-    whileInView: { y: 0, opacity: 1, rotate: 0 },
-    viewport: { once: false, amount: 0.45 },
-    transition: { delay, duration: 0.85, type: 'spring', stiffness: 55, damping: 13 },
-  });
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const obs = new IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { threshold: 0.35 }
+    );
+    obs.observe(el);
+    return () => obs.disconnect();
+  }, []);
 
   return (
-    <section className="ember-screen">
+    <section ref={ref} className={`ember-screen ${inView ? 'in-view' : ''}`}>
       <div className="ember-stage">
-        <motion.div
-          className="ember-flames" aria-hidden="true"
-          initial={{ opacity: 0, scale: 0.7 }}
-          whileInView={{ opacity: 1, scale: 1 }}
-          viewport={{ once: false, amount: 0.45 }}
-          transition={{ delay: 1.15, duration: 0.7 }}
-        >
+        <div className="ember-flames" aria-hidden="true">
           <span /><span /><span /><span /><span />
-        </motion.div>
-        <motion.div
-          className="ember-plate" aria-hidden="true"
-          initial={{ scale: 0.6, opacity: 0 }}
-          whileInView={{ scale: 1, opacity: 1 }}
-          viewport={{ once: false, amount: 0.45 }}
-          transition={{ duration: 0.7 }}
-        />
-        <motion.img
-          src={dish.image}
-          alt={dish.name}
-          className="ember-dish-photo"
-          initial={{ y: -460, opacity: 0, rotate: -7, scale: 0.82 }}
-          whileInView={{ y: 0, opacity: 1, rotate: 0, scale: 1 }}
-          viewport={{ once: false, amount: 0.45 }}
-          transition={{ delay: 0.25, duration: 1.05, type: 'spring', stiffness: 46, damping: 12 }}
-        />
+        </div>
+        <div className="ember-plate" aria-hidden="true" />
+        <img src={dish.image} alt={dish.name} className="ember-dish-photo" />
         {dish.desc.split('. ').map((part, i) => (
-          <motion.span
-            key={part}
-            className={`ember-ing-chip chip-${i}`}
-            initial={{ y: -320, opacity: 0 }}
-            whileInView={{ y: 0, opacity: 1 }}
-            viewport={{ once: false, amount: 0.45 }}
-            transition={{ delay: 0.75 + i * 0.32, duration: 0.8, type: 'spring', stiffness: 60, damping: 13 }}
-          >
+          <span key={part} className={`ember-ing-chip chip-${i}`}>
             {part.replace('.', '')}
-          </motion.span>
+          </span>
         ))}
         <div className="ember-steam" aria-hidden="true"><span /><span /><span /></div>
       </div>
 
-      <motion.div
-        className="ember-copy"
-        initial={{ opacity: 0, y: 60 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: false, amount: 0.45 }}
-        transition={{ delay: 1.25, duration: 0.75 }}
-      >
+      <div className="ember-copy">
         <h2>{dish.name}</h2>
         <p>{dish.desc}</p>
         <div className="ember-amount">₹{dish.price}</div>
@@ -114,7 +87,7 @@ const DishSection = ({ dish, index }) => {
             {added ? 'Added ✓' : 'Add to order'}
           </button>
         </div>
-      </motion.div>
+      </div>
 
       <div className="ember-thumbs" aria-hidden="true">
         {next.map((d) => <img key={d.id} src={d.image} alt="" loading="lazy" />)}
