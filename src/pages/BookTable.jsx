@@ -89,7 +89,7 @@ const BookTable = () => {
                 color: '#FFF', 
                 lineHeight: '1.2' 
               }}>
-                AUTHENTIC SOUTH INDIAN VIBE
+                BRAND OF FOOD LOVERS
               </div>
             </div>
           </div>
@@ -142,7 +142,7 @@ const BookTable = () => {
                   Reservation Confirmed
                 </h2>
                 <p style={{ color: '#A0B3A6', fontSize: '15px', lineHeight: '1.6', marginBottom: '30px' }}>
-                  Your table at Kadappa Café is booked. We look forward to serving you authentic South Indian flavours!
+                  Your table at ZORKO is booked. We look forward to serving you fresh pure-veg flavours!
                 </p>
                 <button 
                   onClick={() => setIsSubmitted(false)}

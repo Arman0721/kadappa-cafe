@@ -53,10 +53,10 @@ const Contact = () => {
             style={{ display: 'flex', flexDirection: 'column' }}
           >
             {[
-              { icon: <MapPin size={24} strokeWidth={1.5} />, title: "VISIT US", details: "123 Kadappa Street, Anna Nagar\nChennai, Tamil Nadu 600040" },
-              { icon: <Phone size={24} strokeWidth={1.5} />, title: "CALL US", details: "+91 98765 43210\n+91 44 2345 6789" },
-              { icon: <Mail size={24} strokeWidth={1.5} />, title: "EMAIL US", details: "hello@kadappacafe.com\nreservations@kadappacafe.com" },
-              { icon: <Clock size={24} strokeWidth={1.5} />, title: "OPENING HOURS", details: "Mon - Sun: 7:00 AM - 11:00 PM\nFilter Coffee starts at 6:00 AM" }
+              { icon: <MapPin size={24} strokeWidth={1.5} />, title: "VISIT US", details: "Shivhare Fitness Building (86/127, Jalesar Road), near Vibhav Nagar & in front of R.S. Plaza\nCivil Lines, Firozabad, UP 283203" },
+              { icon: <Phone size={24} strokeWidth={1.5} />, title: "CALL US", details: "Outlet: +91 8077093159\nFranchise: +91 9909900139" },
+              { icon: <Mail size={24} strokeWidth={1.5} />, title: "INSTAGRAM", details: "@zorko_firozabad\nOrder on Zomato: ZORKO Firozabad" },
+              { icon: <Clock size={24} strokeWidth={1.5} />, title: "OPENING HOURS", details: "Open Daily: 10:00 AM - 10:00 PM\n100% Pure Vegetarian" }
             ].map((item, idx) => (
               <div 
                 key={idx} 

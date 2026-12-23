@@ -28,7 +28,7 @@ const Home = () => {
           <div style={{ position: 'sticky', top: '15vh', height: '600px', display: 'flex', justifyContent: 'flex-end', alignItems: 'flex-start', overflow: 'visible', width: '100%', maxWidth: '1440px', margin: '0 auto', paddingLeft: '5%', paddingRight: '5%' }}>
             <motion.img 
               src="/dosa.png" 
-              alt="Kadappa Cafe Dosa"
+              alt="ZORKO"
               style={{ 
                 width: '110%', 
                 maxWidth: '700px', 
@@ -47,7 +47,7 @@ const Home = () => {
           
           {/* Left Side: Elegant Typography */}
           <div style={{ paddingRight: '20px', zIndex: 2 }}>
-            <div className="text-eyebrow" style={{ color: '#A0B3A6', letterSpacing: '0.2em', fontSize: '13px', marginBottom: '24px' }}>AUTHENTIC SOUTH INDIAN FLAVOURS</div>
+            <div className="text-eyebrow" style={{ color: '#A0B3A6', letterSpacing: '0.2em', fontSize: '13px', marginBottom: '24px' }}>BRAND OF FOOD LOVERS</div>
             
             <h1 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(50px, 6.5vw, 90px)', lineHeight: '1.1', color: '#F4F4F4', marginBottom: '20px', fontWeight: '600' }}>
               Traditional<br/>
@@ -55,7 +55,7 @@ const Home = () => {
             </h1>
             
             <p style={{ fontFamily: "system-ui, sans-serif", color: '#A0B3A6', fontSize: '17px', lineHeight: '1.6', marginBottom: '24px', maxWidth: '480px' }}>
-              Crispy dosas, soft idlis, flavourful vadas and more - made with fresh ingredients and served with authentic South Indian taste.
+              Crispy burgers, cheesy pizzas, momos, pasta, cold coffee and more - 100% pure veg, made fresh in Firozabad.
             </p>
             
             <button className="btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', borderRadius: '30px', padding: '12px 28px', fontSize: '14px', pointerEvents: 'auto' }}>
@@ -86,15 +86,15 @@ const Home = () => {
               style={{ paddingRight: '40px' }}
             >
               <div className="text-eyebrow" style={{ color: '#A0B3A6', letterSpacing: '0.2em', fontSize: '13px', marginBottom: '16px' }}>
-                AUTHENTIC SOUTH INDIAN FLAVOURS
+                BRAND OF FOOD LOVERS
               </div>
               
               <h2 style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(36px, 4vw, 56px)', lineHeight: '1.2', color: '#FFFFFF', marginBottom: '30px', fontWeight: '600' }}>
-                A Taste of South India, <span style={{ color: 'var(--color-tiger-gold)', fontStyle: 'italic' }}>Made Fresh.</span>
+                A Taste of ZORKO, <span style={{ color: 'var(--color-tiger-gold)', fontStyle: 'italic' }}>Made Fresh.</span>
               </h2>
               
               <p style={{ fontFamily: "system-ui, sans-serif", color: '#E0E0E0', fontSize: '16px', lineHeight: '1.8', marginBottom: '24px' }}>
-                At Kadappa Café, we bring the authentic flavours of South India to your table. From crispy golden dosas and soft idlis to flavourful vadas, wholesome thalis, and traditional filter coffee, every bite celebrates the comfort of South Indian cuisine.
+                At ZORKO, we bring fresh pure-veg flavours to your table. From crispy burgers and cheesy pizzas to momos, wraps, pasta, mojitos and cold coffee, every bite celebrates the taste Firozabad loves.
               </p>
               
               <p style={{ fontFamily: "system-ui, sans-serif", color: '#E0E0E0', fontSize: '16px', lineHeight: '1.8', marginBottom: '30px' }}>
@@ -102,7 +102,7 @@ const Home = () => {
               </p>
               
               <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--color-tiger-gold)', marginBottom: '40px', fontSize: '16px', fontWeight: '500' }}>
-                📍 <span style={{ color: '#FFFFFF' }}>Kalinganagar, Bhubaneswar, Odisha</span>
+                📍 <span style={{ color: '#FFFFFF' }}>Jalesar Road, Vibhav Nagar, Firozabad</span>
               </div>
               
               <button className="btn-primary" style={{ display: 'inline-flex', alignItems: 'center', gap: '12px', borderRadius: '30px', padding: '16px 32px', fontSize: '15px' }}>

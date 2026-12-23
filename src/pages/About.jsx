@@ -18,10 +18,10 @@ const About = () => {
             OUR JOURNEY
           </div>
           <h1 className="text-display" style={{ fontSize: 'clamp(50px, 10vw, 120px)', lineHeight: '1', color: 'var(--color-tiger-gold)', marginBottom: '30px' }}>
-            THE KADAPPA <span style={{ color: '#FFF' }}>STORY</span>
+            THE ZORKO <span style={{ color: '#FFF' }}>STORY</span>
           </h1>
           <p style={{ fontFamily: "system-ui, sans-serif", fontSize: '18px', color: '#A0B3A6', maxWidth: '700px', margin: '0 auto', lineHeight: '1.6' }}>
-            A culinary expedition into the heart of South India, blending authentic traditions with a modern dining experience. We believe in serving more than just food; we serve memories.
+            ZORKO — Brand of Food Lovers, Firozabad. A 100% pure-vegetarian fast-food & cafe experience. We believe in serving more than just food; we serve memories.
           </p>
         </motion.div>
       </section>
@@ -41,10 +41,10 @@ const About = () => {
               ROOTED IN <span style={{ color: 'var(--color-tiger-gold)' }}>TRADITION</span>
             </h2>
             <p style={{ fontFamily: "system-ui, sans-serif", color: '#E0E0E0', fontSize: '16px', lineHeight: '1.8', marginBottom: '20px' }}>
-              Kadappa Café was born from a deep love for the rich, diverse flavors of South India. Established in 2026, our mission has always been to bring the warmth of traditional home-cooked meals to your table.
+              ZORKO was born from a deep love for great taste. Located on Jalesar Road, Vibhav Nagar, Firozabad, our mission is to bring fresh, pocket-friendly pure-veg food to your table.
             </p>
             <p style={{ fontFamily: "system-ui, sans-serif", color: '#E0E0E0', fontSize: '16px', lineHeight: '1.8', marginBottom: '30px' }}>
-              Every spice is carefully selected, every batter fermented to perfection, and every filter coffee brewed to evoke the essence of an early morning in Chennai. We don't just cook; we craft experiences that linger on your palate.
+              From crispy burgers and cheesy pizzas to momos, pasta, mojitos and cold coffee — every item is made fresh. We don't just cook; we craft experiences that linger on your palate.
             </p>
             
             <div style={{ display: 'flex', gap: '40px' }}>
@@ -77,7 +77,7 @@ const About = () => {
             }}>
               <img 
                 src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=800" 
-                alt="South Indian Spices" 
+                alt="ZORKO Food" 
                 style={{ width: '100%', height: '400px', objectFit: 'cover', borderRadius: '16px' }}
               />
             </div>
@@ -97,7 +97,7 @@ const About = () => {
             {[
               { icon: <Leaf size={36} strokeWidth={1.5} />, title: "FRESH INGREDIENTS", desc: "We source the finest, freshest ingredients daily to ensure every bite is packed with pure, unadulterated flavor." },
               { icon: <Heart size={36} strokeWidth={1.5} />, title: "MADE WITH LOVE", desc: "Our recipes are passed down through generations, cooked slowly, and served with the warmth of a loving home." },
-              { icon: <Coffee size={36} strokeWidth={1.5} />, title: "AUTHENTIC TASTE", desc: "No compromises. From our filter coffee to our idli batter, we stick strictly to traditional South Indian methods." }
+              { icon: <Coffee size={36} strokeWidth={1.5} />, title: "AUTHENTIC TASTE", desc: "No compromises. 100% pure-veg kitchen, fresh ingredients and taste in every bite." }
             ].map((val, idx) => (
               <motion.div 
                 key={idx}

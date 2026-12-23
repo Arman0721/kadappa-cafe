@@ -37,7 +37,7 @@ const Footer = () => {
                 </svg>
               </div>
             </a>
-            <a href="https://www.instagram.com/kadappacafe/" target="_blank" rel="noopener noreferrer" style={{color: 'var(--color-tiger-gold)'}}>
+            <a href="https://www.instagram.com/zorko_firozabad/" target="_blank" rel="noopener noreferrer" style={{color: 'var(--color-tiger-gold)'}}>
               <div style={{width: '40px', height: '40px', border: '1px solid var(--color-tiger-gold)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', transition: 'all 0.3s ease', backgroundColor: 'rgba(255,193,7,0.1)'}}>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -62,16 +62,16 @@ const Footer = () => {
 
         {/* Center: Logo & Info */}
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <img src="/logo.png" alt="Kadappa Cafe" style={{ height: '140px', width: 'auto', marginBottom: '25px' }} />
+          <img src="/zorko-logo.webp" alt="ZORKO" style={{ height: '140px', width: 'auto', marginBottom: '25px' }} />
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: '15px' }}>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={{color: 'var(--color-tiger-gold)'}}>
               <path d="M12 2L15 8C15 8 18 8 18 12C18 16 12 20 12 20C12 20 6 16 6 12C6 8 9 8 9 8L12 2Z" fill="currentColor"/>
             </svg>
           </div>
-          <p style={{ fontSize: '12px', letterSpacing: '0.2em', color: '#A0B3A6', textTransform: 'uppercase', marginBottom: '20px' }}>AUTHENTIC SOUTH INDIAN FLAVOURS</p>
+          <p style={{ fontSize: '12px', letterSpacing: '0.2em', color: '#A0B3A6', textTransform: 'uppercase', marginBottom: '20px' }}>BRAND OF FOOD LOVERS</p>
           
           <p style={{ fontSize: '14px', lineHeight: '1.8', color: 'rgba(160, 179, 166, 0.8)', textAlign: 'center', maxWidth: '350px', marginBottom: '30px', fontStyle: 'italic', fontFamily: "'Playfair Display', serif" }}>
-            "A culinary journey through the heart of South India. Tradition served fresh every single day."
+            "100% pure-vegetarian fast food & cafe in Firozabad. Fresh taste, served hot every single day."
           </p>
 
           <div style={{ display: 'flex', gap: '20px', fontSize: '12px', letterSpacing: '0.15em' }}>
@@ -95,23 +95,23 @@ const Footer = () => {
               <MapPin size={16} />
             </div>
             <p style={{ color: '#A0B3A6', lineHeight: '1.7', maxWidth: '300px', fontSize: '14px' }}>
-              First Floor, Plot 1079/1110,<br/>
-              above Lenskart, near HDFC Bank,<br/>
-              Mouza, Shampur, Bhubaneswar,<br/>
-              Nuagan, Odisha 751003
+              Shivhare Fitness Building (86/127, Jalesar Road),<br/>
+              near Vibhav Nagar & in front of R.S. Plaza,<br/>
+              Civil Lines, Firozabad,<br/>
+              Uttar Pradesh 283203
             </p>
           </div>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '12px', marginBottom: '30px', paddingLeft: '51px' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#A0B3A6', fontSize: '14px' }}>
-              <Phone size={14} color="var(--color-tiger-gold)" /> +91 98765 43210
+              <Phone size={14} color="var(--color-tiger-gold)" /> +91 8077093159
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '10px', color: '#A0B3A6', fontSize: '14px' }}>
-              <Mail size={14} color="var(--color-tiger-gold)" /> hello@kadappacafe.com
+              <Mail size={14} color="var(--color-tiger-gold)" /> @zorko_firozabad
             </div>
           </div>
 
-          <a href="#" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', color: '#000', backgroundColor: 'var(--color-tiger-gold)', textDecoration: 'none', borderRadius: '30px', padding: '12px 28px', fontSize: '12px', fontWeight: '600', letterSpacing: '0.1em', transition: 'all 0.3s ease', boxShadow: '0 4px 15px rgba(255,193,7,0.3)' }} onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 6px 20px rgba(255,193,7,0.4)' }} onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 15px rgba(255,193,7,0.3)' }}>
+          <a href="https://www.google.com/maps/search/?api=1&query=Shivhare+Fitness+Building+86%2F127+Jalesar+Road+Vibhav+Nagar+Civil+Lines+Firozabad+UP+283203" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', color: '#000', backgroundColor: 'var(--color-tiger-gold)', textDecoration: 'none', borderRadius: '30px', padding: '12px 28px', fontSize: '12px', fontWeight: '600', letterSpacing: '0.1em', transition: 'all 0.3s ease', boxShadow: '0 4px 15px rgba(255,193,7,0.3)' }} onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 6px 20px rgba(255,193,7,0.4)' }} onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)'; e.currentTarget.style.boxShadow = '0 4px 15px rgba(255,193,7,0.3)' }}>
             <Navigation size={14} /> GET DIRECTIONS
           </a>
         </div>
@@ -143,7 +143,7 @@ const Footer = () => {
           </div>
           <div>
             <div style={{ letterSpacing: '0.15em', marginBottom: '4px', fontSize: '11px' }}>OPEN DAILY</div>
-            <div style={{ letterSpacing: '0.05em' }}>7:00 AM - 10:00 PM</div>
+            <div style={{ letterSpacing: '0.05em' }}>10:00 AM - 10:00 PM</div>
           </div>
         </div>
 
@@ -153,13 +153,13 @@ const Footer = () => {
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style={{color: 'var(--color-tiger-gold)'}}>
             <path d="M12 2L15 8C15 8 18 8 18 12C18 16 12 20 12 20C12 20 6 16 6 12C6 8 9 8 9 8L12 2Z" fill="currentColor"/>
           </svg>
-          &copy; 2026 KADAPPA CAFE. ALL RIGHTS RESERVED.
+          &copy; 2026 ZORKO. ALL RIGHTS RESERVED.
         </div>
 
         <div style={{ width: '1px', height: '30px', backgroundColor: 'rgba(255,255,255,0.1)' }}></div>
 
         <div style={{ letterSpacing: '0.15em', color: '#A0B3A6' }}>
-          DOSA &nbsp;&nbsp;|&nbsp;&nbsp; IDLI &nbsp;&nbsp;|&nbsp;&nbsp; FILTER COFFEE
+          BURGERS &nbsp;&nbsp;|&nbsp;&nbsp; PIZZAS &nbsp;&nbsp;|&nbsp;&nbsp; COLD COFFEE
         </div>
 
       </div>

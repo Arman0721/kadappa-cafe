@@ -5,7 +5,7 @@ const Navbar = () => {
   return (
     <nav className="navbar">
       <div className="nav-brand">
-        <img src="/logo.png" alt="Kadappa Cafe" style={{height: '130px', width: 'auto'}} />
+        <img src="/zorko-logo.webp" alt="ZORKO" style={{height: '130px', width: 'auto'}} />
       </div>
       <div className="nav-links">
         <Link to="/" className="nav-link">HOME</Link>

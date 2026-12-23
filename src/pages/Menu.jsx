@@ -271,7 +271,7 @@ const Menu = () => {
                 </h2>
                 
                 <p style={{ color: '#A0B3A6', fontFamily: "system-ui, sans-serif", fontSize: '15px', lineHeight: '1.6', marginBottom: '30px' }}>
-                  Turn the pages to explore our handcrafted dishes. From crisp, golden dosas to rich, aromatic filter coffee—every recipe is a tribute to authentic South Indian heritage.
+                  Turn the pages to explore our handcrafted dishes. From crispy burgers to rich, aromatic cold coffee—every recipe is made fresh at ZORKO Firozabad.
                 </p>
                 
                 <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '24px' }}>
